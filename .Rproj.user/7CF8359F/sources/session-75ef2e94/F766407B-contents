@@ -1,0 +1,338 @@
+---
+title: "Percepción de desigualdad económica y participación política en Chile"
+author: "Diana Bustamante"
+format: html
+editor: visual
+theme: darkly
+toc: true
+toc-depth: 3
+number-sections: true
+lang: es
+execute:
+  warning: false
+  message: false
+---
+
+```{r}
+pacman::p_load(tidyr,
+               dplyr,
+               sjPlot,
+               sjmisc,
+               psych,
+               texreg,
+               haven,
+               ggplot2,
+               lmtest,
+               gtsummary,
+               DescTools)
+```
+
+```{r}
+install.packages("janitor")
+library(janitor)
+```
+
+![](images/Chile-la-desigualdad-que-persiste-1024x360.jpg)
+
+## 1. [Introducción]{.underline}
+
+La desigualdad económica ha ocupado un lugar central dentro del debate público chileno durante las últimas décadas (@nikolakakis2024). A pesar del crecimiento económico y de los procesos de modernización experimentados por el país, amplios sectores de la población continúan percibiendo que las diferencias de ingresos y oportunidades son excesivas e injustas. Estas percepciones poseen consecuencias no solo económicas, sino también sociales y políticas, ya que influyen en la forma en que las personas interpretan la legitimidad del orden social y participan dentro de la vida pública.
+
+Desde la sociología política, las percepciones de desigualdad permiten comprender cómo los individuos evalúan la distribución de recursos y oportunidades existentes en la sociedad. La desigualdad percibida no corresponde únicamente a una condición económica objetiva, sino también a una interpretación subjetiva respecto de qué tan justa o legítima es dicha distribución (@dubet2011).
+
+En Chile, la participación política no convencional, particularmente las marchas y manifestaciones, ha adquirido una relevancia importante durante los últimos años. Las movilizaciones sociales han mostrado que distintos sectores utilizan la protesta como mecanismo de expresión frente a desigualdades sociales, económicas y políticas (@moralesquiroga2018).
+
+En este contexto, el presente trabajo busca analizar la relación entre percepción de desigualdad económica y participación política en Chile utilizando datos del Estudio Longitudinal Social de Chie (ELSOC), elaborado por el Centro de Estudios de Conflicto y Cohesión Social (COES) (@coes2023).
+
+### 1.1 [Hipótesis de investigación]{.underline}
+
+- **H1:** A mayor percepción de desigualdad económica, mayor frecuencia de participación en marchas y manifestaciones.
+
+- **H2:** Las personas más jóvenes presentan una mayor participación política no convencional.
+
+- **H3:** La percepción de desigualdad económica tiene un efecto significativo sobre la probabilidad de participar frecuentemente en protestas.
+
+## 2. [Fuente de datos]{.underline}
+
+Para este trabajo se utilizarán datos del Estudio Longitudinal Social de Chile (ELSOC), elaborado por el Centro de Estudios de Conflicto y Cohesión Social (COES). Esta encuesta longitudinal recopila información sobre percepciones sociales, actitudes políticas, participación y condiciones socioeconómicas de la población chilena.
+
+```{r}
+elsoc <- read_dta(
+  "C:/Users/ALUMNO/OneDrive - Universidad Alberto Hurtado/Desktop/Practico 4/Practico-4/input/ELSOC_Long_2016_2023 (1).dta"
+)
+
+```
+
+## 3. [Operacionalización de variables]{.underline}
+
+## 3.1 [Datos y variables]{.underline}
+
+Para el desarrollo de esta investigación se seleccionaron variables provenientes de la base de datos ELSOC que permiten aproximarse al fenómeno estudiado.
+
+La variable principal corresponde a la percepción de desigualdad económica, operacionalizada mediante la pregunta “¿Las diferencias de ingreso son demasiado grandes?”. Esta variable posee un nivel de medición ordinal, ya que mide grados de acuerdo frente a una afirmación relacionada con desigualdad.
+
+La participación política no convencional se operacionalizó mediante la variable de participación en marchas o manifestaciones pacíficas. Esta variable también corresponde a un nivel de medición ordinal, puesto que registra distintos niveles de frecuencia de participación.
+
+Como variables de caracterización sociodemográfica se utilizaron edad y sexo. La edad corresponde a una variable de razón, mientras que sexo constituye una variable nominal.
+
+Además, se considera incorporar en futuras etapas una escala de percepción de desigualdad construida a partir de distintos indicadores presentes en ELSOC relacionados con justicia distributiva y desigualdad económica.
+
+Para efectos descriptivos, la variable ordinal c18_11 fue tratada como numérica, permitiendo el cálculo de medidas de tendencia central.
+
+- c18_11: grado de acuerdo con la frase “Las diferencias de ingreso son demasiado grandes”. Esta variable corresponde a un nivel de medición ordinal, ya que expresa distintos niveles de acuerdo respecto a la percepción de desigualdad económica.
+
+- c08_02: frecuencia de participación en marchas o manifestaciones pacíficas. Corresponde a una variable ordinal, puesto que mide distintos niveles de frecuencia de participación política no convencional.
+
+- m0_edad: edad de la persona entrevistada. Variable de nivel de razón, utilizada para caracterizar sociodemográficamente a la muestra y observar posibles diferencias generacionales en la participación política.
+
+- desigualdad_num: recodificación numérica de la variable c18_11, utilizada para el cálculo de estadísticos descriptivos como promedio y desviación estándar. Se trabaja como variable de intervalo para efectos analíticos descriptivos.
+
+- m0_sexo: sexo de la persona entrevistada. Variable nominal utilizada para describir la composición de la muestra según género.
+
+```{r}
+elsoc <- elsoc %>%
+  select(
+    c18_11,
+    c18_12,
+    c18_13,
+    c08_02,
+    m0_edad,
+    m0_sexo
+  ) %>%
+  mutate(
+    across(
+      c(c18_11, c18_12, c18_13, c08_02, m0_edad),
+      ~na_if(., -999)
+    ),
+    
+    sexo = case_when(
+      m0_sexo == 1 ~ "Hombre",
+      m0_sexo == 2 ~ "Mujer",
+      TRUE ~ NA_character_
+    ),
+    
+    desigualdad_num = as.numeric(c18_11),
+    desigualdad2_num = as.numeric(c18_12),
+    desigualdad3_num = as.numeric(c18_13),
+    participacion_num = as.numeric(c08_02)
+  ) %>%
+  
+  drop_na(
+    desigualdad_num,
+    participacion_num,
+    m0_edad
+  )
+  
+```
+
+## 4. [Construcción de índice de percepción de desigualdad]{.underline}
+
+La construcción de escalas permite medir fenómenos sociales complejos mediante la combinación de distintos indicadores relacionados conceptualmente (@cronbach1951). En este trabajo se construyó una escala de percepción de desigualdad económica utilizando distintos ítems asociados a justicia distributiva y desigualdad social presentes en la base ELSOC.
+
+Para evaluar la consistencia interna de la escala se utilizó el Alfa de Cronbach, estadístico ampliamente utilizado en investigación social para evaluar la fiabilidad de escalas compuestas (@cronbach1951).
+
+### 5.1 [Consistencia interna]{.underline}
+
+```{r}
+names(elsoc)[grep("desigual", names(elsoc))]
+```
+
+```{r}
+str(elsoc$desigualdad_num)
+str(elsoc$desigualdad2_num)
+str(elsoc$desigualdad3_num)
+```
+
+```{r}
+summary(elsoc$desigualdad2_num)
+summary(elsoc$desigualdad3_num)
+```
+
+```{r}
+names(elsoc)[grep("c18", names(elsoc))]
+```
+
+```{r}
+summary(elsoc$c18_11)
+summary(elsoc$c18_12)
+summary(elsoc$c18_13)
+```
+
+```{r}
+library(haven)
+library(dplyr)
+
+elsoc <- elsoc %>%
+  mutate(
+    desigualdad_num  = as.numeric(as_factor(c18_11)),
+    desigualdad2_num = as.numeric(as_factor(c18_12)),
+    desigualdad3_num = as.numeric(as_factor(c18_13))
+  )
+```
+
+```{r}
+table(elsoc$c18_12, useNA = "always")
+table(elsoc$c18_13, useNA = "always")
+```
+
+```{r}
+elsoc <- elsoc %>%
+  mutate(
+    desigualdad_num  = as.numeric(c18_11),
+    desigualdad2_num = as.numeric(c18_12),
+    desigualdad3_num = as.numeric(c18_13)
+  )
+```
+
+```{r}
+summary(elsoc$desigualdad2_num)
+summary(elsoc$desigualdad3_num)
+```
+
+```{r}
+escala_desigualdad <- elsoc %>%
+  select(
+    desigualdad_num,
+    desigualdad2_num,
+    desigualdad3_num
+  )
+
+psych::alpha(escala_desigualdad)
+```
+
+La escala presenta una consistencia interna adecuada cuando el alfa de Cronbach es superior a 0.70. Esto indica que los ítems seleccionados miden de manera relativamente consistente la percepción de desigualdad económica.
+
+### 5.2 [Construcción del índice]{.underline}
+
+```{r}
+elsoc <- elsoc %>%
+  mutate(
+    indice_desigualdad = rowMeans(
+      select(
+        .,
+        desigualdad_num,
+        desigualdad2_num,
+        desigualdad3_num
+      ),
+      na.rm = TRUE
+    )
+  )
+```
+
+## 6. [Estadísticos descriptivos]{.underline}
+
+```{r}
+elsoc %>%
+  select(
+    indice_desigualdad,
+    participacion_num,
+    m0_edad
+  ) %>%
+  tbl_summary(
+    statistic = all_continuous() ~ "{mean} ({sd})",
+    digits = all_continuous() ~ 2
+  ) %>%
+  bold_labels()
+```
+
+Los resultados descriptivos muestran que la percepción de desigualdad económica presenta niveles relativamente altos dentro de la muestra. Asimismo, la participación en marchas y manifestaciones posee frecuencias menores, aunque una parte importante de la población declara haber participado ocasionalmente.
+
+La edad promedio de la muestra permite observar la presencia de distintos grupos etarios dentro del estudio.
+
+## 7. [Tablas de frecuencia]{.underline}
+
+### 7.1 Sexo
+
+```{r}
+elsoc %>%
+  tabyl(sexo)
+```
+
+### 7.2 Participación en marchas
+
+```{r}
+elsoc %>%
+  tabyl(c08_02)
+```
+
+La composición de la muestra presenta representación tanto de hombres como de mujeres. En relación con la participación política no convencional, se observa que la mayoría de las personas participa con baja frecuencia en marchas o manifestaciones.
+
+## 8. [Asociación entre variables]{.underline}
+
+La correlación permite observar el grado de asociación existente entre variables cuantitativas, identificando relaciones positivas o negativas entre ellas (@field2013). En este caso, se busca explorar la relación entre percepción de desigualdad económica, participación política y edad.
+
+### 8.1 [Matriz de correlaciones]{.underline}
+
+```{r}
+cor_data <- elsoc %>%
+  select(
+    indice_desigualdad,
+    participacion_num,
+    m0_edad
+  )
+
+cor_matrix <- cor(
+  cor_data,
+  use = "pairwise.complete.obs"
+)
+
+corrplot(
+  cor_matrix,
+  method = "color",
+  type = "upper",
+  tl.col = "black",
+  addCoef.col = "black")
+```
+
+La matriz de correlaciones muestra una asociación positiva entre percepción de desigualdad y participación en marchas, aunque de magnitud moderada o débil. Esto sugiere que quienes perciben mayores niveles de desigualdad económica tienden a participar con mayor frecuencia en acciones políticas no convencionales.
+
+Por otro lado, la edad presenta una asociación negativa con participación política, indicando que las personas más jóvenes tienden a participar más frecuentemente en manifestaciones.
+
+## 9. [Gráficos]{.underline}
+
+### 9.1 [*Gráfico 1*]{.underline}: [*Percepción de desigualdad*]{.underline}
+
+```{r}
+ggplot(elsoc, aes(x = factor(c18_11))) +
+  geom_bar() +
+  labs(
+    title = "Percepción de desigualdad económica",
+    x = "Nivel de acuerdo",
+    y = "Frecuencia"
+  ) +
+  theme_minimal() +
+  theme(
+    axis.text.x = element_text(
+      angle = 45,
+      hjust = 1
+    )
+  )
+```
+
+El gráfico evidencia que una proporción importante de las personas encuestadas se encuentra de acuerdo con la afirmación de que las diferencias de ingreso son demasiado grandes en Chile.
+
+### 9.2 [*Gráfico 2*]{.underline}*: [Percepción política y desigualdad]{.underline}*
+
+```{r}
+ggplot(elsoc,
+       aes(x = factor(c08_02),
+           fill = factor(c18_11))) +
+  geom_bar(position = "fill") +
+  labs(
+    title = "Participación en marchas según percepción de desigualdad",
+    x = "Frecuencia de participación",
+    y = "Proporción",
+    fill = "Percepción de desigualdad"
+  ) +
+  theme_minimal() +
+  theme(
+    axis.text.x = element_text(
+      angle = 45,
+      hjust = 1
+    )
+  )
+```
+
+El gráfico muestra que quienes poseen mayores niveles de acuerdo con la existencia de desigualdad económica tienden a reportar mayores niveles de participación en marchas y manifestaciones.
+
+## 10.

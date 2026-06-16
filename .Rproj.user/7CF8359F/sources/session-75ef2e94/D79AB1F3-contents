@@ -1,0 +1,29 @@
+---
+title: "Percepción de desigualdad económica y participación política en Chile"
+author: "Diana Bustamante"
+format: revealjs
+theme: dark
+editor: source
+---
+
+# Presentación
+
+## segunda lámina
+
+:::: {.columns}
+
+::: {.column width="20%"}
+Columna izquierda
+:::
+
+```{r}
+1+1
+```
+
+::: {.column width="80%"}
+Columna derecha
+:::
+
+```{r}
+2+2
+```
