@@ -3,7 +3,7 @@
     "path": "C:/Users/ALUMNO/OneDrive - Universidad Alberto Hurtado/Desktop/Practico 4/Practico-4/proc/Practico 4.qmd",
     "project_path": "proc/Practico 4.qmd",
     "type": "quarto_markdown",
-    "hash": "0",
+    "hash": "1031328502",
     "contents": "",
     "dirty": false,
     "created": 1781640516310.0,
@@ -16,14 +16,16 @@
         "Source": "Source",
         "docOutlineVisible": "1",
         "rmdVisualCollapsedChunks": "",
-        "rmdVisualModeLocation": "11516:7366.6669921875"
+        "rmdVisualModeLocation": "1618:1000.0000610351562",
+        "cursorPosition": "38,0",
+        "scrollLine": "28"
     },
     "folds": "",
-    "lastKnownWriteTime": 1781640431,
+    "lastKnownWriteTime": 1781673374,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1781640530798,
+    "last_content_update": 1781673375133,
     "read_only": false,
     "read_only_alternatives": []
 }

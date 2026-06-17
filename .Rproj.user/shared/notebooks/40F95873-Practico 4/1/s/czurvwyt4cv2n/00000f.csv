@@ -1,0 +1,6 @@
+"0","elsoc <- elsoc %>%"
+"0","  mutate("
+"0","    desigualdad_num  = as.numeric(c18_11),"
+"0","    desigualdad2_num = as.numeric(c18_12),"
+"0","    desigualdad3_num = as.numeric(c18_13)"
+"0","  )"

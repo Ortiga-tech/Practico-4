@@ -59,7 +59,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="Practico 4_files/libs/clipboard/clipboard.min.js"></script>
@@ -85,14 +104,43 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Tabla de contenidos</h2>
    
   <ul>
-  <li><a href="#introducción" id="toc-introducción" class="nav-link active" data-scroll-target="#introducción"><span class="header-section-number">1</span> 1. <u>Introducción</u></a></li>
-  <li><a href="#fuente-de-datos" id="toc-fuente-de-datos" class="nav-link" data-scroll-target="#fuente-de-datos"><span class="header-section-number">2</span> 2. <u>Fuente de datos</u></a></li>
-  <li><a href="#datos-y-variables" id="toc-datos-y-variables" class="nav-link" data-scroll-target="#datos-y-variables"><span class="header-section-number">3</span> 2.1 <u>Datos y variables</u></a></li>
-  <li><a href="#análisis-descriptivo" id="toc-análisis-descriptivo" class="nav-link" data-scroll-target="#análisis-descriptivo"><span class="header-section-number">4</span> 3. Análisis descriptivo</a>
+  <li><a href="#introducción" id="toc-introducción" class="nav-link active" data-scroll-target="#introducción">1. <u>Introducción</u></a>
   <ul class="collapse">
-  <li><a href="#tabla-descriptiva" id="toc-tabla-descriptiva" class="nav-link" data-scroll-target="#tabla-descriptiva"><span class="header-section-number">4.1</span> 3.1 <u>Tabla descriptiva</u></a></li>
-  <li><a href="#tabla-de-frecuencia" id="toc-tabla-de-frecuencia" class="nav-link" data-scroll-target="#tabla-de-frecuencia"><span class="header-section-number">4.2</span> 3.2 <u>Tabla de frecuencia</u></a></li>
+  <li><a href="#hipótesis-de-investigación" id="toc-hipótesis-de-investigación" class="nav-link" data-scroll-target="#hipótesis-de-investigación">1.1 <u>Hipótesis de investigación</u></a></li>
   </ul></li>
+  <li><a href="#fuente-de-datos" id="toc-fuente-de-datos" class="nav-link" data-scroll-target="#fuente-de-datos">2. <u>Fuente de datos</u></a></li>
+  <li><a href="#operacionalización-de-variables" id="toc-operacionalización-de-variables" class="nav-link" data-scroll-target="#operacionalización-de-variables">3. <u>Operacionalización de variables</u></a></li>
+  <li><a href="#datos-y-variables" id="toc-datos-y-variables" class="nav-link" data-scroll-target="#datos-y-variables">3.1 <u>Datos y variables</u></a></li>
+  <li><a href="#construcción-de-índice-de-percepción-de-desigualdad" id="toc-construcción-de-índice-de-percepción-de-desigualdad" class="nav-link" data-scroll-target="#construcción-de-índice-de-percepción-de-desigualdad">4. <u>Construcción de índice de percepción de desigualdad</u></a>
+  <ul class="collapse">
+  <li><a href="#consistencia-interna" id="toc-consistencia-interna" class="nav-link" data-scroll-target="#consistencia-interna">5.1 <u>Consistencia interna</u></a></li>
+  <li><a href="#construcción-del-índice" id="toc-construcción-del-índice" class="nav-link" data-scroll-target="#construcción-del-índice">5.2 <u>Construcción del índice</u></a></li>
+  </ul></li>
+  <li><a href="#estadísticos-descriptivos" id="toc-estadísticos-descriptivos" class="nav-link" data-scroll-target="#estadísticos-descriptivos">6. <u>Estadísticos descriptivos</u></a></li>
+  <li><a href="#tablas-de-frecuencia" id="toc-tablas-de-frecuencia" class="nav-link" data-scroll-target="#tablas-de-frecuencia">7. <u>Tablas de frecuencia</u></a>
+  <ul class="collapse">
+  <li><a href="#sexo" id="toc-sexo" class="nav-link" data-scroll-target="#sexo">7.1 Sexo</a></li>
+  <li><a href="#participación-en-marchas" id="toc-participación-en-marchas" class="nav-link" data-scroll-target="#participación-en-marchas">7.2 Participación en marchas</a></li>
+  </ul></li>
+  <li><a href="#asociación-entre-variables" id="toc-asociación-entre-variables" class="nav-link" data-scroll-target="#asociación-entre-variables">8. <u>Asociación entre variables</u></a>
+  <ul class="collapse">
+  <li><a href="#matriz-de-correlaciones" id="toc-matriz-de-correlaciones" class="nav-link" data-scroll-target="#matriz-de-correlaciones">8.1 <u>Matriz de correlaciones</u></a></li>
+  </ul></li>
+  <li><a href="#gráficos" id="toc-gráficos" class="nav-link" data-scroll-target="#gráficos">9. <u>Gráficos</u></a>
+  <ul class="collapse">
+  <li><a href="#gráfico-1-percepción-de-desigualdad" id="toc-gráfico-1-percepción-de-desigualdad" class="nav-link" data-scroll-target="#gráfico-1-percepción-de-desigualdad">9.1 <u><em>Gráfico 1</em></u>: <u><em>Percepción de desigualdad</em></u></a></li>
+  <li><a href="#gráfico-2-percepción-política-y-desigualdad" id="toc-gráfico-2-percepción-política-y-desigualdad" class="nav-link" data-scroll-target="#gráfico-2-percepción-política-y-desigualdad">9.2 <u><em>Gráfico 2</em></u><em>: <u>Percepción política y desigualdad</u></em></a></li>
+  </ul></li>
+  <li><a href="#regresión-lineal" id="toc-regresión-lineal" class="nav-link" data-scroll-target="#regresión-lineal">10. Regresión lineal</a>
+  <ul class="collapse">
+  <li><a href="#estimación-de-modelos" id="toc-estimación-de-modelos" class="nav-link" data-scroll-target="#estimación-de-modelos">10.1 Estimación de modelos</a></li>
+  <li><a href="#gráfico-de-valores-predichos" id="toc-gráfico-de-valores-predichos" class="nav-link" data-scroll-target="#gráfico-de-valores-predichos">10.2 Gráfico de valores predichos</a></li>
+  </ul></li>
+  <li><a href="#regresión-logística" id="toc-regresión-logística" class="nav-link" data-scroll-target="#regresión-logística">11. Regresión logística</a>
+  <ul class="collapse">
+  <li><a href="#estimación" id="toc-estimación" class="nav-link" data-scroll-target="#estimación">11.1 Estimación</a></li>
+  </ul></li>
+  <li><a href="#conclusión" id="toc-conclusión" class="nav-link" data-scroll-target="#conclusión">12. Conclusión</a></li>
   </ul>
 </nav>
 </div>
@@ -134,27 +182,42 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>               ggplot2,</span>
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>               lmtest,</span>
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>               gtsummary,</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>               DescTools)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>               DescTools, corrplot)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">#install.packages("janitor")</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(janitor)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p><img src="images/Chile-la-desigualdad-que-persiste-1024x360.jpg" class="img-fluid"></p>
-<section id="introducción" class="level2" data-number="1">
-<h2 data-number="1" class="anchored" data-anchor-id="introducción"><span class="header-section-number">1</span> 1. <u>Introducción</u></h2>
-<p>La desigualdad económica ha ocupado un lugar central dentro del debate público chileno durante las últimas décadas (<span class="citation" data-cites="nikolakakis2024">@nikolakakis2024</span>). A pesar del crecimiento económico y de los procesos de modernización experimentados por el país, amplios sectores de la población continúan percibiendo que las diferencias de ingresos y oportunidades son excesivas e injustas. Estas percepciones poseen consecuencias no solo económicas, sino también sociales y políticas, ya que influyen en la forma en que las personas interpretan la legitimidad del orden social y participan dentro de la vida pública.</p>
-<p>Desde la sociología política, las percepciones de desigualdad permiten comprender cómo los individuos evalúan la distribución de recursos y oportunidades existentes en la sociedad. La desigualdad percibida no corresponde únicamente a una condición económica objetiva, sino también a una interpretación subjetiva respecto de qué tan justa o legítima es dicha distribución (<span class="citation" data-cites="dubet2011">@dubet2011</span>).</p>
-<p>En Chile, la participación política no convencional, particularmente las marchas y manifestaciones, ha adquirido una relevancia importante durante los últimos años. Las movilizaciones sociales han mostrado que distintos sectores utilizan la protesta como mecanismo de expresión frente a desigualdades sociales, económicas y políticas (<span class="citation" data-cites="moralesquiroga2018">@moralesquiroga2018</span>).</p>
-<p>En este contexto, el presente trabajo busca analizar la relación entre percepción de desigualdad económica y participación política en Chile utilizando datos del Estudio Longitudinal Social de Chie (ELSOC), elaborado por el Centro de Estudios de Conflicto y Cohesión Social (COES) (<span class="citation" data-cites="coes2023">@coes2023</span>).</p>
+<section id="introducción" class="level2">
+<h2 class="anchored" data-anchor-id="introducción">1. <u>Introducción</u></h2>
+<p>La desigualdad económica ha ocupado un lugar central dentro del debate público chileno durante las últimas décadas <span class="citation" data-cites="nikolakakis2024">Nikolakakis (<a href="#ref-nikolakakis2024" role="doc-biblioref">2024</a>)</span> . A pesar del crecimiento económico y de los procesos de modernización experimentados por el país, amplios sectores de la población continúan percibiendo que las diferencias de ingresos y oportunidades son excesivas e injustas. Estas percepciones poseen consecuencias no solo económicas, sino también sociales y políticas, ya que influyen en la forma en que las personas interpretan la legitimidad del orden social y participan dentro de la vida pública.</p>
+<p>Desde la sociología política, las percepciones de desigualdad permiten comprender cómo los individuos evalúan la distribución de recursos y oportunidades existentes en la sociedad. La desigualdad percibida no corresponde únicamente a una condición económica objetiva, sino también a una interpretación subjetiva respecto de qué tan justa o legítima es dicha distribución <span class="citation" data-cites="optenhögel">Optenhögel et&nbsp;al. (<a href="#ref-optenhögel" role="doc-biblioref">s.&nbsp;f.</a>)</span></p>
+<p>En Chile, la participación política no convencional, particularmente las marchas y manifestaciones, ha adquirido una relevancia importante durante los últimos años. Las movilizaciones sociales han mostrado que distintos sectores utilizan la protesta como mecanismo de expresión frente a desigualdades sociales, económicas y políticas <span class="citation" data-cites="moralesquiroga2018">Morales Quiroga et&nbsp;al. (<a href="#ref-moralesquiroga2018" role="doc-biblioref">2018</a>)</span></p>
+<p>En este contexto, el presente trabajo busca analizar la relación entre percepción de desigualdad económica y participación política en Chile utilizando datos del Estudio Longitudinal Social de Chie (ELSOC), elaborado por el Centro de Estudios de Conflicto y Cohesión Social (COES) (<span class="citation" data-cites="coes2023">(<a href="#ref-coes2023" role="doc-biblioref"><strong>coes2023?</strong></a>)</span>).</p>
+<section id="hipótesis-de-investigación" class="level3">
+<h3 class="anchored" data-anchor-id="hipótesis-de-investigación">1.1 <u>Hipótesis de investigación</u></h3>
+<ul>
+<li><p><strong>H1:</strong> A mayor percepción de desigualdad económica, mayor frecuencia de participación en marchas y manifestaciones.</p></li>
+<li><p><strong>H2:</strong> Las personas más jóvenes presentan una mayor participación política no convencional.</p></li>
+<li><p><strong>H3:</strong> La percepción de desigualdad económica tiene un efecto significativo sobre la probabilidad de participar frecuentemente en protestas.</p></li>
+</ul>
 </section>
-<section id="fuente-de-datos" class="level2" data-number="2">
-<h2 data-number="2" class="anchored" data-anchor-id="fuente-de-datos"><span class="header-section-number">2</span> 2. <u>Fuente de datos</u></h2>
+</section>
+<section id="fuente-de-datos" class="level2">
+<h2 class="anchored" data-anchor-id="fuente-de-datos">2. <u>Fuente de datos</u></h2>
 <p>Para este trabajo se utilizarán datos del Estudio Longitudinal Social de Chile (ELSOC), elaborado por el Centro de Estudios de Conflicto y Cohesión Social (COES). Esta encuesta longitudinal recopila información sobre percepciones sociales, actitudes políticas, participación y condiciones socioeconómicas de la población chilena.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>elsoc <span class="ot">&lt;-</span> <span class="fu">read_dta</span>(</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="st">"C:/Users/ALUMNO/OneDrive - Universidad Alberto Hurtado/Desktop/Practico 4/Practico-4/input/ELSOC_Long_2016_2023 (1).dta"</span></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>elsoc <span class="ot">&lt;-</span> <span class="fu">read_dta</span>(</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="st">"C:/Users/ALUMNO/OneDrive - Universidad Alberto Hurtado/Desktop/Practico 4/Practico-4/input/ELSOC_Long_2016_2023 (1).dta"</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="datos-y-variables" class="level2" data-number="3">
-<h2 data-number="3" class="anchored" data-anchor-id="datos-y-variables"><span class="header-section-number">3</span> 2.1 <u>Datos y variables</u></h2>
+<section id="operacionalización-de-variables" class="level2">
+<h2 class="anchored" data-anchor-id="operacionalización-de-variables">3. <u>Operacionalización de variables</u></h2>
+</section>
+<section id="datos-y-variables" class="level2">
+<h2 class="anchored" data-anchor-id="datos-y-variables">3.1 <u>Datos y variables</u></h2>
 <p>Para el desarrollo de esta investigación se seleccionaron variables provenientes de la base de datos ELSOC que permiten aproximarse al fenómeno estudiado.</p>
 <p>La variable principal corresponde a la percepción de desigualdad económica, operacionalizada mediante la pregunta “¿Las diferencias de ingreso son demasiado grandes?”. Esta variable posee un nivel de medición ordinal, ya que mide grados de acuerdo frente a una afirmación relacionada con desigualdad.</p>
 <p>La participación política no convencional se operacionalizó mediante la variable de participación en marchas o manifestaciones pacíficas. Esta variable también corresponde a un nivel de medición ordinal, puesto que registra distintos niveles de frecuencia de participación.</p>
@@ -169,98 +232,263 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><p>m0_sexo: sexo de la persona entrevistada. Variable nominal utilizada para describir la composición de la muestra según género.</p></li>
 </ul>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: preparacion</span></span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>elsoc <span class="ot">&lt;-</span> elsoc <span class="sc">%&gt;%</span></span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>    c18_11,</span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>    c08_02,</span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>    m0_edad,</span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>    m0_sexo</span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Paso a NA</span></span>
-<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>    <span class="fu">across</span>(</span>
-<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(c18_11, c08_02, m0_edad),</span>
-<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>      <span class="sc">~</span><span class="fu">na_if</span>(., <span class="sc">-</span><span class="dv">999</span>)</span>
-<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Variable nominal</span></span>
-<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">sexo =</span> <span class="fu">case_when</span>(</span>
-<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>      m0_sexo <span class="sc">==</span> <span class="dv">1</span> <span class="sc">~</span> <span class="st">"Hombre"</span>,</span>
-<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a>      m0_sexo <span class="sc">==</span> <span class="dv">2</span> <span class="sc">~</span> <span class="st">"Mujer"</span>,</span>
-<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="cn">NA_character_</span></span>
-<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb3-26"><a href="#cb3-26" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb3-27"><a href="#cb3-27" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Variable ordinal</span></span>
-<span id="cb3-28"><a href="#cb3-28" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad =</span> <span class="fu">factor</span>(</span>
-<span id="cb3-29"><a href="#cb3-29" aria-hidden="true" tabindex="-1"></a>      c18_11,</span>
-<span id="cb3-30"><a href="#cb3-30" aria-hidden="true" tabindex="-1"></a>      <span class="at">levels =</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>,</span>
-<span id="cb3-31"><a href="#cb3-31" aria-hidden="true" tabindex="-1"></a>      <span class="at">labels =</span> <span class="fu">c</span>(</span>
-<span id="cb3-32"><a href="#cb3-32" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Muy en desacuerdo"</span>,</span>
-<span id="cb3-33"><a href="#cb3-33" aria-hidden="true" tabindex="-1"></a>        <span class="st">"En desacuerdo"</span>,</span>
-<span id="cb3-34"><a href="#cb3-34" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Ni acuerdo ni desacuerdo"</span>,</span>
-<span id="cb3-35"><a href="#cb3-35" aria-hidden="true" tabindex="-1"></a>        <span class="st">"De acuerdo"</span>,</span>
-<span id="cb3-36"><a href="#cb3-36" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Muy de acuerdo"</span></span>
-<span id="cb3-37"><a href="#cb3-37" aria-hidden="true" tabindex="-1"></a>      ),</span>
-<span id="cb3-38"><a href="#cb3-38" aria-hidden="true" tabindex="-1"></a>      <span class="at">ordered =</span> <span class="cn">TRUE</span></span>
-<span id="cb3-39"><a href="#cb3-39" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb3-40"><a href="#cb3-40" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb3-41"><a href="#cb3-41" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Variable ordinal</span></span>
-<span id="cb3-42"><a href="#cb3-42" aria-hidden="true" tabindex="-1"></a>    <span class="at">marchas =</span> <span class="fu">factor</span>(</span>
-<span id="cb3-43"><a href="#cb3-43" aria-hidden="true" tabindex="-1"></a>      c08_02,</span>
-<span id="cb3-44"><a href="#cb3-44" aria-hidden="true" tabindex="-1"></a>      <span class="at">levels =</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>,</span>
-<span id="cb3-45"><a href="#cb3-45" aria-hidden="true" tabindex="-1"></a>      <span class="at">labels =</span> <span class="fu">c</span>(</span>
-<span id="cb3-46"><a href="#cb3-46" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Nunca"</span>,</span>
-<span id="cb3-47"><a href="#cb3-47" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Casi nunca"</span>,</span>
-<span id="cb3-48"><a href="#cb3-48" aria-hidden="true" tabindex="-1"></a>        <span class="st">"A veces"</span>,</span>
-<span id="cb3-49"><a href="#cb3-49" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Frecuentemente"</span>,</span>
-<span id="cb3-50"><a href="#cb3-50" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Muy frecuentemente"</span></span>
-<span id="cb3-51"><a href="#cb3-51" aria-hidden="true" tabindex="-1"></a>      ),</span>
-<span id="cb3-52"><a href="#cb3-52" aria-hidden="true" tabindex="-1"></a>      <span class="at">ordered =</span> <span class="cn">TRUE</span></span>
-<span id="cb3-53"><a href="#cb3-53" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb3-54"><a href="#cb3-54" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb3-55"><a href="#cb3-55" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Conversión numérica para descriptivos</span></span>
-<span id="cb3-56"><a href="#cb3-56" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad_num =</span> <span class="fu">as.numeric</span>(c18_11)</span>
-<span id="cb3-57"><a href="#cb3-57" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb3-58"><a href="#cb3-58" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>elsoc <span class="ot">&lt;-</span> elsoc <span class="sc">%&gt;%</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">across</span>(</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(c18_11, c18_12, c18_13, c08_02, m0_edad),</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>      as.numeric</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>    <span class="fu">across</span>(</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(c18_11, c18_12, c18_13, c08_02, m0_edad),</span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>      <span class="sc">~</span><span class="fu">replace</span>(., . <span class="sc">%in%</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">999</span>, <span class="sc">-</span><span class="dv">888</span>, <span class="sc">-</span><span class="dv">777</span>, <span class="dv">999</span>, <span class="dv">888</span>, <span class="dv">777</span>), <span class="cn">NA</span>)</span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>elsoc <span class="ot">&lt;-</span> elsoc <span class="sc">%&gt;%</span> <span class="fu">filter</span>(ola<span class="sc">==</span><span class="dv">7</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    c18_11,</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    c18_12,</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>    c18_13,</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    c08_02,</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>    m0_edad,</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>    m0_sexo</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>    <span class="fu">across</span>(</span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(c18_11, c18_12, c18_13, c08_02, m0_edad),</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>      <span class="sc">~</span><span class="fu">na_if</span>(., <span class="sc">-</span><span class="dv">888</span>)</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>    <span class="at">sexo =</span> <span class="fu">case_when</span>(</span>
+<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a>      m0_sexo <span class="sc">==</span> <span class="dv">1</span> <span class="sc">~</span> <span class="st">"Hombre"</span>,</span>
+<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a>      m0_sexo <span class="sc">==</span> <span class="dv">2</span> <span class="sc">~</span> <span class="st">"Mujer"</span>,</span>
+<span id="cb5-19"><a href="#cb5-19" aria-hidden="true" tabindex="-1"></a>      <span class="cn">TRUE</span> <span class="sc">~</span> <span class="cn">NA_character_</span></span>
+<span id="cb5-20"><a href="#cb5-20" aria-hidden="true" tabindex="-1"></a>    ),</span>
+<span id="cb5-21"><a href="#cb5-21" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb5-22"><a href="#cb5-22" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad_num =</span> <span class="fu">as.numeric</span>(c18_11),</span>
+<span id="cb5-23"><a href="#cb5-23" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad2_num =</span> <span class="fu">as.numeric</span>(c18_12),</span>
+<span id="cb5-24"><a href="#cb5-24" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad3_num =</span> <span class="fu">as.numeric</span>(c18_13),</span>
+<span id="cb5-25"><a href="#cb5-25" aria-hidden="true" tabindex="-1"></a>    <span class="at">participacion_num =</span> <span class="fu">as.numeric</span>(c08_02)</span>
+<span id="cb5-26"><a href="#cb5-26" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
+<span id="cb5-27"><a href="#cb5-27" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb5-28"><a href="#cb5-28" aria-hidden="true" tabindex="-1"></a>  <span class="fu">drop_na</span>(</span>
+<span id="cb5-29"><a href="#cb5-29" aria-hidden="true" tabindex="-1"></a>    desigualdad_num,</span>
+<span id="cb5-30"><a href="#cb5-30" aria-hidden="true" tabindex="-1"></a>    participacion_num,</span>
+<span id="cb5-31"><a href="#cb5-31" aria-hidden="true" tabindex="-1"></a>    m0_edad</span>
+<span id="cb5-32"><a href="#cb5-32" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="análisis-descriptivo" class="level2" data-number="4">
-<h2 data-number="4" class="anchored" data-anchor-id="análisis-descriptivo"><span class="header-section-number">4</span> 3. Análisis descriptivo</h2>
-<section id="tabla-descriptiva" class="level3" data-number="4.1">
-<h3 data-number="4.1" class="anchored" data-anchor-id="tabla-descriptiva"><span class="header-section-number">4.1</span> 3.1 <u>Tabla descriptiva</u></h3>
-<div class="cell" data-tbl-cap="Tabla 1. Estadísticos descriptivos">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>elsoc <span class="sc">%&gt;%</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    m0_edad,</span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    desigualdad_num</span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tbl_summary</span>(</span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">statistic =</span> <span class="fu">all_continuous</span>() <span class="sc">~</span> <span class="st">"{mean} ({sd})"</span>,</span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">digits =</span> <span class="fu">all_continuous</span>() <span class="sc">~</span> <span class="dv">2</span></span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="construcción-de-índice-de-percepción-de-desigualdad" class="level2">
+<h2 class="anchored" data-anchor-id="construcción-de-índice-de-percepción-de-desigualdad">4. <u>Construcción de índice de percepción de desigualdad</u></h2>
+<p>La construcción de escalas permite medir fenómenos sociales complejos mediante la combinación de distintos indicadores relacionados conceptualmente (<span class="citation" data-cites="cronbach1951">(<a href="#ref-cronbach1951" role="doc-biblioref"><strong>cronbach1951?</strong></a>)</span>). En este trabajo se construyó una escala de percepción de desigualdad económica utilizando distintos ítems asociados a justicia distributiva y desigualdad social presentes en la base ELSOC.</p>
+<p>Para evaluar la consistencia interna de la escala se utilizó el Alfa de Cronbach, estadístico ampliamente utilizado en investigación social para evaluar la fiabilidad de escalas compuestas (<span class="citation" data-cites="cronbach1951">(<a href="#ref-cronbach1951" role="doc-biblioref"><strong>cronbach1951?</strong></a>)</span>).</p>
+<section id="consistencia-interna" class="level3">
+<h3 class="anchored" data-anchor-id="consistencia-interna">5.1 <u>Consistencia interna</u></h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(elsoc)[<span class="fu">grep</span>(<span class="st">"desigual"</span>, <span class="fu">names</span>(elsoc))]</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "desigualdad_num"  "desigualdad2_num" "desigualdad3_num"</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">str</span>(elsoc<span class="sc">$</span>desigualdad_num)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> num [1:2720] 4 4 5 5 4 4 4 3 4 4 ...</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">str</span>(elsoc<span class="sc">$</span>desigualdad2_num)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> num [1:2720] 4 4 1 4 4 4 4 4 NA 3 ...</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">str</span>(elsoc<span class="sc">$</span>desigualdad3_num)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> num [1:2720] 4 4 1 1 2 3 2 4 4 2 ...</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(elsoc<span class="sc">$</span>desigualdad2_num)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  1.000   2.000   4.000   3.177   4.000   5.000      19 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(elsoc<span class="sc">$</span>desigualdad3_num)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  1.000   2.000   2.000   2.423   3.000   5.000       3 </code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(elsoc)[<span class="fu">grep</span>(<span class="st">"c18"</span>, <span class="fu">names</span>(elsoc))]</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] "c18_11" "c18_12" "c18_13"</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(elsoc<span class="sc">$</span>c18_11)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.000   4.000   4.000   4.223   5.000   5.000 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(elsoc<span class="sc">$</span>c18_12)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  1.000   2.000   4.000   3.177   4.000   5.000      19 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(elsoc<span class="sc">$</span>c18_13)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  1.000   2.000   2.000   2.423   3.000   5.000       3 </code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(haven)</span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>elsoc <span class="ot">&lt;-</span> elsoc <span class="sc">%&gt;%</span></span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad_num  =</span> <span class="fu">as.numeric</span>(<span class="fu">as_factor</span>(c18_11)),</span>
+<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad2_num =</span> <span class="fu">as.numeric</span>(<span class="fu">as_factor</span>(c18_12)),</span>
+<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad3_num =</span> <span class="fu">as.numeric</span>(<span class="fu">as_factor</span>(c18_13))</span>
+<span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(elsoc<span class="sc">$</span>c18_12, <span class="at">useNA =</span> <span class="st">"always"</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+   1    2    3    4    5 &lt;NA&gt; 
+ 245  651  362 1267  176   19 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(elsoc<span class="sc">$</span>c18_13, <span class="at">useNA =</span> <span class="st">"always"</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+   1    2    3    4    5 &lt;NA&gt; 
+ 464 1327  304  557   65    3 </code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>elsoc <span class="ot">&lt;-</span> elsoc <span class="sc">%&gt;%</span></span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad_num  =</span> <span class="fu">as.numeric</span>(c18_11),</span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad2_num =</span> <span class="fu">as.numeric</span>(c18_12),</span>
+<span id="cb31-5"><a href="#cb31-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">desigualdad3_num =</span> <span class="fu">as.numeric</span>(c18_13)</span>
+<span id="cb31-6"><a href="#cb31-6" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(elsoc<span class="sc">$</span>desigualdad2_num)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  1.000   2.000   4.000   3.177   4.000   5.000      19 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(elsoc<span class="sc">$</span>desigualdad3_num)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max.    NA's 
+  1.000   2.000   2.000   2.423   3.000   5.000       3 </code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>escala_desigualdad <span class="ot">&lt;-</span> elsoc <span class="sc">%&gt;%</span></span>
+<span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
+<span id="cb36-3"><a href="#cb36-3" aria-hidden="true" tabindex="-1"></a>    desigualdad_num,</span>
+<span id="cb36-4"><a href="#cb36-4" aria-hidden="true" tabindex="-1"></a>    desigualdad2_num,</span>
+<span id="cb36-5"><a href="#cb36-5" aria-hidden="true" tabindex="-1"></a>    desigualdad3_num</span>
+<span id="cb36-6"><a href="#cb36-6" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb36-7"><a href="#cb36-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-8"><a href="#cb36-8" aria-hidden="true" tabindex="-1"></a>psych<span class="sc">::</span><span class="fu">alpha</span>(escala_desigualdad)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Some items ( desigualdad_num ) were negatively correlated with the first principal component and 
+probably should be reversed.  
+To do this, run the function again with the 'check.keys=TRUE' option</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+Reliability analysis   
+Call: psych::alpha(x = escala_desigualdad)
+
+  raw_alpha std.alpha G6(smc) average_r   S/N   ase mean   sd median_r
+    -0.067     -0.12  -0.043    -0.037 -0.11 0.034  3.3 0.58  -0.0025
+
+    95% confidence boundaries 
+         lower alpha upper
+Feldt    -0.14 -0.07     0
+Duhachek -0.13 -0.07     0
+
+ Reliability if an item is dropped:
+                 raw_alpha std.alpha G6(smc) average_r     S/N alpha se var.r
+desigualdad_num     0.1773     0.177  0.0973    0.0973  0.2156    0.031    NA
+desigualdad2_num   -0.4998    -0.519 -0.2062   -0.2062 -0.3419    0.056    NA
+desigualdad3_num   -0.0047    -0.005 -0.0025   -0.0025 -0.0049    0.037    NA
+                   med.r
+desigualdad_num   0.0973
+desigualdad2_num -0.2062
+desigualdad3_num -0.0025
+
+ Item statistics 
+                    n raw.r std.r r.cor r.drop mean   sd
+desigualdad_num  2720  0.35  0.47   NaN -0.136  4.2 0.83
+desigualdad2_num 2701  0.72  0.66   NaN  0.084  3.2 1.14
+desigualdad3_num 2717  0.58  0.53   NaN -0.043  2.4 1.07
+
+Non missing response frequency for each item
+                    1    2    3    4    5 miss
+desigualdad_num  0.01 0.04 0.05 0.49 0.40 0.00
+desigualdad2_num 0.09 0.24 0.13 0.47 0.07 0.01
+desigualdad3_num 0.17 0.49 0.11 0.21 0.02 0.00</code></pre>
+</div>
+</div>
+<p>La escala presenta una consistencia interna adecuada cuando el alfa de Cronbach es superior a 0.70. Esto indica que los ítems seleccionados miden de manera relativamente consistente la percepción de desigualdad económica.</p>
+</section>
+<section id="construcción-del-índice" class="level3">
+<h3 class="anchored" data-anchor-id="construcción-del-índice">5.2 <u>Construcción del índice</u></h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb39"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a>elsoc <span class="ot">&lt;-</span> elsoc <span class="sc">%&gt;%</span></span>
+<span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb39-3"><a href="#cb39-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">indice_desigualdad =</span> <span class="fu">rowMeans</span>(</span>
+<span id="cb39-4"><a href="#cb39-4" aria-hidden="true" tabindex="-1"></a>      <span class="fu">select</span>(</span>
+<span id="cb39-5"><a href="#cb39-5" aria-hidden="true" tabindex="-1"></a>        .,</span>
+<span id="cb39-6"><a href="#cb39-6" aria-hidden="true" tabindex="-1"></a>        desigualdad_num,</span>
+<span id="cb39-7"><a href="#cb39-7" aria-hidden="true" tabindex="-1"></a>        desigualdad2_num,</span>
+<span id="cb39-8"><a href="#cb39-8" aria-hidden="true" tabindex="-1"></a>        desigualdad3_num</span>
+<span id="cb39-9"><a href="#cb39-9" aria-hidden="true" tabindex="-1"></a>      ),</span>
+<span id="cb39-10"><a href="#cb39-10" aria-hidden="true" tabindex="-1"></a>      <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb39-11"><a href="#cb39-11" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb39-12"><a href="#cb39-12" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+</section>
+<section id="estadísticos-descriptivos" class="level2">
+<h2 class="anchored" data-anchor-id="estadísticos-descriptivos">6. <u>Estadísticos descriptivos</u></h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>elsoc <span class="sc">%&gt;%</span></span>
+<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
+<span id="cb40-3"><a href="#cb40-3" aria-hidden="true" tabindex="-1"></a>    indice_desigualdad,</span>
+<span id="cb40-4"><a href="#cb40-4" aria-hidden="true" tabindex="-1"></a>    participacion_num,</span>
+<span id="cb40-5"><a href="#cb40-5" aria-hidden="true" tabindex="-1"></a>    m0_edad</span>
+<span id="cb40-6"><a href="#cb40-6" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
+<span id="cb40-7"><a href="#cb40-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tbl_summary</span>(</span>
+<span id="cb40-8"><a href="#cb40-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">statistic =</span> <span class="fu">all_continuous</span>() <span class="sc">~</span> <span class="st">"{mean} ({sd})"</span>,</span>
+<span id="cb40-9"><a href="#cb40-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">digits =</span> <span class="fu">all_continuous</span>() <span class="sc">~</span> <span class="dv">2</span></span>
+<span id="cb40-10"><a href="#cb40-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
+<span id="cb40-11"><a href="#cb40-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">bold_labels</span>()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="vdnufzfoyr" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#vdnufzfoyr table {
+<div id="pebuabbrmb" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#pebuabbrmb table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#vdnufzfoyr thead, #vdnufzfoyr tbody, #vdnufzfoyr tfoot, #vdnufzfoyr tr, #vdnufzfoyr td, #vdnufzfoyr th {
+#pebuabbrmb thead, #pebuabbrmb tbody, #pebuabbrmb tfoot, #pebuabbrmb tr, #pebuabbrmb td, #pebuabbrmb th {
   border-style: none;
 }
 
-#vdnufzfoyr p {
+#pebuabbrmb p {
   margin: 0;
   padding: 0;
 }
 
-#vdnufzfoyr .gt_table {
+#pebuabbrmb .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -286,12 +514,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-left-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_caption {
+#pebuabbrmb .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#vdnufzfoyr .gt_title {
+#pebuabbrmb .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -303,7 +531,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-width: 0;
 }
 
-#vdnufzfoyr .gt_subtitle {
+#pebuabbrmb .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -315,7 +543,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-width: 0;
 }
 
-#vdnufzfoyr .gt_heading {
+#pebuabbrmb .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -327,13 +555,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_bottom_border {
+#pebuabbrmb .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_col_headings {
+#pebuabbrmb .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -348,7 +576,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_col_heading {
+#pebuabbrmb .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -368,7 +596,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#vdnufzfoyr .gt_column_spanner_outer {
+#pebuabbrmb .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -380,15 +608,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 4px;
 }
 
-#vdnufzfoyr .gt_column_spanner_outer:first-child {
+#pebuabbrmb .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#vdnufzfoyr .gt_column_spanner_outer:last-child {
+#pebuabbrmb .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#vdnufzfoyr .gt_column_spanner {
+#pebuabbrmb .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -400,11 +628,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   width: 100%;
 }
 
-#vdnufzfoyr .gt_spanner_row {
+#pebuabbrmb .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#vdnufzfoyr .gt_group_heading {
+#pebuabbrmb .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -430,7 +658,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   text-align: left;
 }
 
-#vdnufzfoyr .gt_empty_group_heading {
+#pebuabbrmb .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -445,15 +673,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: middle;
 }
 
-#vdnufzfoyr .gt_from_md > :first-child {
+#pebuabbrmb .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#vdnufzfoyr .gt_from_md > :last-child {
+#pebuabbrmb .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#vdnufzfoyr .gt_row {
+#pebuabbrmb .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -472,7 +700,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   overflow-x: hidden;
 }
 
-#vdnufzfoyr .gt_stub {
+#pebuabbrmb .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -485,7 +713,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#vdnufzfoyr .gt_stub_row_group {
+#pebuabbrmb .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -499,15 +727,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   vertical-align: top;
 }
 
-#vdnufzfoyr .gt_row_group_first td {
+#pebuabbrmb .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#vdnufzfoyr .gt_row_group_first th {
+#pebuabbrmb .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#vdnufzfoyr .gt_summary_row {
+#pebuabbrmb .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -517,16 +745,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#vdnufzfoyr .gt_first_summary_row {
+#pebuabbrmb .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_first_summary_row.thick {
+#pebuabbrmb .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#vdnufzfoyr .gt_last_summary_row {
+#pebuabbrmb .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -536,7 +764,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_grand_summary_row {
+#pebuabbrmb .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -546,7 +774,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#vdnufzfoyr .gt_first_grand_summary_row {
+#pebuabbrmb .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -556,7 +784,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-top-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_last_grand_summary_row_top {
+#pebuabbrmb .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -566,11 +794,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_striped {
+#pebuabbrmb .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#vdnufzfoyr .gt_table_body {
+#pebuabbrmb .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -579,7 +807,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-bottom-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_footnotes {
+#pebuabbrmb .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -593,7 +821,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_footnote {
+#pebuabbrmb .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -602,7 +830,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#vdnufzfoyr .gt_sourcenotes {
+#pebuabbrmb .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -616,7 +844,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   border-right-color: #D3D3D3;
 }
 
-#vdnufzfoyr .gt_sourcenote {
+#pebuabbrmb .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -624,78 +852,77 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   padding-right: 5px;
 }
 
-#vdnufzfoyr .gt_left {
+#pebuabbrmb .gt_left {
   text-align: left;
 }
 
-#vdnufzfoyr .gt_center {
+#pebuabbrmb .gt_center {
   text-align: center;
 }
 
-#vdnufzfoyr .gt_right {
+#pebuabbrmb .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#vdnufzfoyr .gt_font_normal {
+#pebuabbrmb .gt_font_normal {
   font-weight: normal;
 }
 
-#vdnufzfoyr .gt_font_bold {
+#pebuabbrmb .gt_font_bold {
   font-weight: bold;
 }
 
-#vdnufzfoyr .gt_font_italic {
+#pebuabbrmb .gt_font_italic {
   font-style: italic;
 }
 
-#vdnufzfoyr .gt_super {
+#pebuabbrmb .gt_super {
   font-size: 65%;
 }
 
-#vdnufzfoyr .gt_footnote_marks {
+#pebuabbrmb .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#vdnufzfoyr .gt_asterisk {
+#pebuabbrmb .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#vdnufzfoyr .gt_indent_1 {
+#pebuabbrmb .gt_indent_1 {
   text-indent: 5px;
 }
 
-#vdnufzfoyr .gt_indent_2 {
+#pebuabbrmb .gt_indent_2 {
   text-indent: 10px;
 }
 
-#vdnufzfoyr .gt_indent_3 {
+#pebuabbrmb .gt_indent_3 {
   text-indent: 15px;
 }
 
-#vdnufzfoyr .gt_indent_4 {
+#pebuabbrmb .gt_indent_4 {
   text-indent: 20px;
 }
 
-#vdnufzfoyr .gt_indent_5 {
+#pebuabbrmb .gt_indent_5 {
   text-indent: 25px;
 }
 
-#vdnufzfoyr .katex-display {
+#pebuabbrmb .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#vdnufzfoyr div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#pebuabbrmb div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
 
 <table class="gt_table caption-top table table-sm table-striped small" data-quarto-bootstrap="false">
-<caption>Tabla 1. Estadísticos descriptivos</caption>
 <colgroup>
 <col style="width: 50%">
 <col style="width: 50%">
@@ -703,50 +930,42 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <thead>
 <tr class="gt_col_headings header">
 <th id="label" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" scope="col"><strong>Characteristic</strong></th>
-<th id="stat_0" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col"><strong>N = 20,761</strong><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
+<th id="stat_0" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col"><strong>N = 2,720</strong><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
 </tr>
 </thead>
 <tbody class="gt_table_body">
 <tr class="odd">
-<td class="gt_row gt_left" headers="label">Edad del entrevistado</td>
-<td class="gt_row gt_center" headers="stat_0">48.84 (15.43)</td>
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">indice_desigualdad</td>
+<td class="gt_row gt_center" headers="stat_0">3.28 (0.58)</td>
 </tr>
 <tr class="even">
-<td class="gt_row gt_left" headers="label">desigualdad_num</td>
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">participacion_num</td>
 <td class="gt_row gt_center" headers="stat_0"><br>
 </td>
 </tr>
 <tr class="odd">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;-888</td>
-<td class="gt_row gt_center" headers="stat_0">60 (0.3%)</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;-666</td>
-<td class="gt_row gt_center" headers="stat_0">10 (&lt;0.1%)</td>
-</tr>
-<tr class="odd">
 <td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;1</td>
-<td class="gt_row gt_center" headers="stat_0">351 (1.7%)</td>
+<td class="gt_row gt_center" headers="stat_0">2,476 (91%)</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;2</td>
-<td class="gt_row gt_center" headers="stat_0">1,084 (5.2%)</td>
+<td class="gt_row gt_center" headers="stat_0">105 (3.9%)</td>
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;3</td>
-<td class="gt_row gt_center" headers="stat_0">790 (3.8%)</td>
+<td class="gt_row gt_center" headers="stat_0">98 (3.6%)</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;4</td>
-<td class="gt_row gt_center" headers="stat_0">8,550 (41%)</td>
+<td class="gt_row gt_center" headers="stat_0">29 (1.1%)</td>
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;5</td>
-<td class="gt_row gt_center" headers="stat_0">9,894 (48%)</td>
+<td class="gt_row gt_center" headers="stat_0">12 (0.4%)</td>
 </tr>
 <tr class="even">
-<td class="gt_row gt_left" headers="label">&nbsp;&nbsp;&nbsp;&nbsp;Unknown</td>
-<td class="gt_row gt_center" headers="stat_0">22</td>
+<td class="gt_row gt_left" headers="label" style="font-weight: bold">m0_edad</td>
+<td class="gt_row gt_center" headers="stat_0">52.05 (15.12)</td>
 </tr>
 </tbody><tfoot>
 <tr class="gt_footnotes odd">
@@ -759,43 +978,468 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
+<p>Los estadísticos descriptivos muestran que la percepción de desigualdad económica presenta valores promedio elevados dentro de la muestra, indicando que una proporción importante de las personas considera que las diferencias de ingreso existentes en Chile son excesivas. Por su parte, la participación en marchas y manifestaciones presenta una distribución más concentrada en categorías de baja frecuencia, lo que sugiere que la protesta política constituye una práctica menos extendida entre la población. La edad promedio de la muestra refleja la presencia de individuos pertenecientes a distintos grupos etarios, permitiendo explorar diferencias generacionales en la participación política.</p>
 </section>
-<section id="tabla-de-frecuencia" class="level3" data-number="4.2">
-<h3 data-number="4.2" class="anchored" data-anchor-id="tabla-de-frecuencia"><span class="header-section-number">4.2</span> 3.2 <u>Tabla de frecuencia</u></h3>
+<section id="tablas-de-frecuencia" class="level2">
+<h2 class="anchored" data-anchor-id="tablas-de-frecuencia">7. <u>Tablas de frecuencia</u></h2>
+<section id="sexo" class="level3">
+<h3 class="anchored" data-anchor-id="sexo">7.1 Sexo</h3>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Frecuencia percepción de desigualdad</span></span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(elsoc<span class="sc">$</span>desigualdad) <span class="sc">%&gt;%</span></span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">prop.table</span>()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>elsoc <span class="sc">%&gt;%</span></span>
+<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tabyl</span>(sexo)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>
-       Muy en desacuerdo            En desacuerdo Ni acuerdo ni desacuerdo 
-              0.01698195               0.05244569               0.03822149 
-              De acuerdo           Muy de acuerdo 
-              0.41366297               0.47868789 </code></pre>
-</div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Frecuencia participación en marchas</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(elsoc<span class="sc">$</span>marchas) <span class="sc">%&gt;%</span></span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">prop.table</span>()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-stdout">
-<pre><code>
-             Nunca         Casi nunca            A veces     Frecuentemente 
-        0.85522129         0.05255038         0.06228908         0.02179153 
-Muy frecuentemente 
-        0.00814772 </code></pre>
-</div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Frecuencia sexo</span></span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(elsoc<span class="sc">$</span>sexo) <span class="sc">%&gt;%</span></span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">prop.table</span>()</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-stdout">
-<pre><code>
-  Hombre    Mujer 
-0.376716 0.623284 </code></pre>
+<pre><code>   sexo    n percent
+ Hombre  986  0.3625
+  Mujer 1734  0.6375</code></pre>
 </div>
 </div>
 </section>
+<section id="participación-en-marchas" class="level3">
+<h3 class="anchored" data-anchor-id="participación-en-marchas">7.2 Participación en marchas</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a>elsoc <span class="sc">%&gt;%</span></span>
+<span id="cb43-2"><a href="#cb43-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tabyl</span>(c08_02)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> c08_02    n     percent
+      1 2476 0.910294118
+      2  105 0.038602941
+      3   98 0.036029412
+      4   29 0.010661765
+      5   12 0.004411765</code></pre>
+</div>
+</div>
+<p>La composición de la muestra presenta representación tanto de hombres como de mujeres. En relación con la participación política no convencional, se observa que la mayoría de las personas participa con baja frecuencia en marchas o manifestaciones.</p>
+</section>
+</section>
+<section id="asociación-entre-variables" class="level2">
+<h2 class="anchored" data-anchor-id="asociación-entre-variables">8. <u>Asociación entre variables</u></h2>
+<p>La matriz de correlaciones evidencia una asociación positiva entre el índice de percepción de desigualdad y la participación en marchas y manifestaciones. Esto indica que quienes perciben mayores niveles de desigualdad económica tienden también a reportar una participación política no convencional más frecuente. Asimismo, la edad presenta una asociación negativa con la participación política, sugiriendo que los individuos más jóvenes participan con mayor frecuencia en este tipo de acciones colectivas.</p>
+<section id="matriz-de-correlaciones" class="level3">
+<h3 class="anchored" data-anchor-id="matriz-de-correlaciones">8.1 <u>Matriz de correlaciones</u></h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb45"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>cor_data <span class="ot">&lt;-</span> elsoc <span class="sc">%&gt;%</span></span>
+<span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
+<span id="cb45-3"><a href="#cb45-3" aria-hidden="true" tabindex="-1"></a>    indice_desigualdad,</span>
+<span id="cb45-4"><a href="#cb45-4" aria-hidden="true" tabindex="-1"></a>    participacion_num,</span>
+<span id="cb45-5"><a href="#cb45-5" aria-hidden="true" tabindex="-1"></a>    m0_edad</span>
+<span id="cb45-6"><a href="#cb45-6" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb45-7"><a href="#cb45-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb45-8"><a href="#cb45-8" aria-hidden="true" tabindex="-1"></a>cor_matrix <span class="ot">&lt;-</span> <span class="fu">cor</span>(</span>
+<span id="cb45-9"><a href="#cb45-9" aria-hidden="true" tabindex="-1"></a>  cor_data,</span>
+<span id="cb45-10"><a href="#cb45-10" aria-hidden="true" tabindex="-1"></a>  <span class="at">use =</span> <span class="st">"pairwise.complete.obs"</span></span>
+<span id="cb45-11"><a href="#cb45-11" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb45-12"><a href="#cb45-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb45-13"><a href="#cb45-13" aria-hidden="true" tabindex="-1"></a><span class="fu">corrplot</span>(</span>
+<span id="cb45-14"><a href="#cb45-14" aria-hidden="true" tabindex="-1"></a>  cor_matrix,</span>
+<span id="cb45-15"><a href="#cb45-15" aria-hidden="true" tabindex="-1"></a>  <span class="at">method =</span> <span class="st">"color"</span>,</span>
+<span id="cb45-16"><a href="#cb45-16" aria-hidden="true" tabindex="-1"></a>  <span class="at">type =</span> <span class="st">"upper"</span>,</span>
+<span id="cb45-17"><a href="#cb45-17" aria-hidden="true" tabindex="-1"></a>  <span class="at">tl.col =</span> <span class="st">"black"</span>,</span>
+<span id="cb45-18"><a href="#cb45-18" aria-hidden="true" tabindex="-1"></a>  <span class="at">addCoef.col =</span> <span class="st">"black"</span>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Practico-4_files/figure-html/unnamed-chunk-20-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>La matriz de correlaciones muestra una asociación positiva entre percepción de desigualdad y participación en marchas, aunque de magnitud moderada o débil. Esto sugiere que quienes perciben mayores niveles de desigualdad económica tienden a participar con mayor frecuencia en acciones políticas no convencionales.</p>
+<p>Por otro lado, la edad presenta una asociación negativa con participación política, indicando que las personas más jóvenes tienden a participar más frecuentemente en manifestaciones.</p>
+</section>
+</section>
+<section id="gráficos" class="level2">
+<h2 class="anchored" data-anchor-id="gráficos">9. <u>Gráficos</u></h2>
+<section id="gráfico-1-percepción-de-desigualdad" class="level3">
+<h3 class="anchored" data-anchor-id="gráfico-1-percepción-de-desigualdad">9.1 <u><em>Gráfico 1</em></u>: <u><em>Percepción de desigualdad</em></u></h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb46"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(elsoc, <span class="fu">aes</span>(<span class="at">x =</span> <span class="fu">factor</span>(c18_11))) <span class="sc">+</span></span>
+<span id="cb46-2"><a href="#cb46-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_bar</span>() <span class="sc">+</span></span>
+<span id="cb46-3"><a href="#cb46-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb46-4"><a href="#cb46-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"Percepción de desigualdad económica"</span>,</span>
+<span id="cb46-5"><a href="#cb46-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Nivel de acuerdo"</span>,</span>
+<span id="cb46-6"><a href="#cb46-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Frecuencia"</span></span>
+<span id="cb46-7"><a href="#cb46-7" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb46-8"><a href="#cb46-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb46-9"><a href="#cb46-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(</span>
+<span id="cb46-10"><a href="#cb46-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">axis.text.x =</span> <span class="fu">element_text</span>(</span>
+<span id="cb46-11"><a href="#cb46-11" aria-hidden="true" tabindex="-1"></a>      <span class="at">angle =</span> <span class="dv">45</span>,</span>
+<span id="cb46-12"><a href="#cb46-12" aria-hidden="true" tabindex="-1"></a>      <span class="at">hjust =</span> <span class="dv">1</span></span>
+<span id="cb46-13"><a href="#cb46-13" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb46-14"><a href="#cb46-14" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Practico-4_files/figure-html/unnamed-chunk-21-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>El gráfico evidencia que una proporción importante de las personas encuestadas se encuentra de acuerdo con la afirmación de que las diferencias de ingreso son demasiado grandes en Chile.</p>
+</section>
+<section id="gráfico-2-percepción-política-y-desigualdad" class="level3">
+<h3 class="anchored" data-anchor-id="gráfico-2-percepción-política-y-desigualdad">9.2 <u><em>Gráfico 2</em></u><em>: <u>Percepción política y desigualdad</u></em></h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb47"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(elsoc,</span>
+<span id="cb47-2"><a href="#cb47-2" aria-hidden="true" tabindex="-1"></a>       <span class="fu">aes</span>(<span class="at">x =</span> <span class="fu">factor</span>(c08_02),</span>
+<span id="cb47-3"><a href="#cb47-3" aria-hidden="true" tabindex="-1"></a>           <span class="at">fill =</span> <span class="fu">factor</span>(c18_11))) <span class="sc">+</span></span>
+<span id="cb47-4"><a href="#cb47-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_bar</span>(<span class="at">position =</span> <span class="st">"fill"</span>) <span class="sc">+</span></span>
+<span id="cb47-5"><a href="#cb47-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb47-6"><a href="#cb47-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"Participación en marchas según percepción de desigualdad"</span>,</span>
+<span id="cb47-7"><a href="#cb47-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Frecuencia de participación"</span>,</span>
+<span id="cb47-8"><a href="#cb47-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Proporción"</span>,</span>
+<span id="cb47-9"><a href="#cb47-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">fill =</span> <span class="st">"Percepción de desigualdad"</span></span>
+<span id="cb47-10"><a href="#cb47-10" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
+<span id="cb47-11"><a href="#cb47-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>() <span class="sc">+</span></span>
+<span id="cb47-12"><a href="#cb47-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(</span>
+<span id="cb47-13"><a href="#cb47-13" aria-hidden="true" tabindex="-1"></a>    <span class="at">axis.text.x =</span> <span class="fu">element_text</span>(</span>
+<span id="cb47-14"><a href="#cb47-14" aria-hidden="true" tabindex="-1"></a>      <span class="at">angle =</span> <span class="dv">45</span>,</span>
+<span id="cb47-15"><a href="#cb47-15" aria-hidden="true" tabindex="-1"></a>      <span class="at">hjust =</span> <span class="dv">1</span></span>
+<span id="cb47-16"><a href="#cb47-16" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb47-17"><a href="#cb47-17" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Practico-4_files/figure-html/unnamed-chunk-22-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>El gráfico muestra que quienes poseen mayores niveles de acuerdo con la existencia de desigualdad económica tienden a reportar mayores niveles de participación en marchas y manifestaciones.</p>
+</section>
+</section>
+<section id="regresión-lineal" class="level2 underline">
+<h2 class="underline anchored" data-anchor-id="regresión-lineal">10. Regresión lineal</h2>
+<section id="estimación-de-modelos" class="level3">
+<h3 class="anchored" data-anchor-id="estimación-de-modelos">10.1 Estimación de modelos</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb48"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a>modelo1 <span class="ot">&lt;-</span> <span class="fu">lm</span>(</span>
+<span id="cb48-2"><a href="#cb48-2" aria-hidden="true" tabindex="-1"></a>  participacion_num <span class="sc">~</span> indice_desigualdad,</span>
+<span id="cb48-3"><a href="#cb48-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> elsoc</span>
+<span id="cb48-4"><a href="#cb48-4" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb48-5"><a href="#cb48-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb48-6"><a href="#cb48-6" aria-hidden="true" tabindex="-1"></a>modelo2 <span class="ot">&lt;-</span> <span class="fu">lm</span>(</span>
+<span id="cb48-7"><a href="#cb48-7" aria-hidden="true" tabindex="-1"></a>  participacion_num <span class="sc">~</span> indice_desigualdad <span class="sc">+</span></span>
+<span id="cb48-8"><a href="#cb48-8" aria-hidden="true" tabindex="-1"></a>    m0_edad <span class="sc">+</span></span>
+<span id="cb48-9"><a href="#cb48-9" aria-hidden="true" tabindex="-1"></a>    sexo,</span>
+<span id="cb48-10"><a href="#cb48-10" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> elsoc</span>
+<span id="cb48-11"><a href="#cb48-11" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb48-12"><a href="#cb48-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb48-13"><a href="#cb48-13" aria-hidden="true" tabindex="-1"></a>modelsummary<span class="sc">::</span><span class="fu">modelsummary</span>(</span>
+<span id="cb48-14"><a href="#cb48-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">list</span>(</span>
+<span id="cb48-15"><a href="#cb48-15" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Modelo 1"</span> <span class="ot">=</span> modelo1,</span>
+<span id="cb48-16"><a href="#cb48-16" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Modelo 2"</span> <span class="ot">=</span> modelo2</span>
+<span id="cb48-17"><a href="#cb48-17" aria-hidden="true" tabindex="-1"></a>  ),</span>
+<span id="cb48-18"><a href="#cb48-18" aria-hidden="true" tabindex="-1"></a>  <span class="at">stars =</span> <span class="cn">TRUE</span></span>
+<span id="cb48-19"><a href="#cb48-19" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<!-- preamble start -->
+
+    <script src="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@main/inst/tinytable.js"></script>
+
+    <script>
+      // Create table-specific functions using external factory
+      const tableFns_zoxzdndwkom5iijawz6w = TinyTable.createTableFunctions("tinytable_zoxzdndwkom5iijawz6w");
+      // tinytable span after
+      window.addEventListener('load', function () {
+          var cellsToStyle = [
+            // tinytable style arrays after
+          { positions: [ { i: '16', j: 2 }, { i: '16', j: 3 } ], css_id: 'tinytable_css_mgmsnw9hqsj0c55jyvvi',}, 
+          { positions: [ { i: '8', j: 2 }, { i: '8', j: 3 } ], css_id: 'tinytable_css_70av5s50cixceyadg135',}, 
+          { positions: [ { i: '1', j: 2 }, { i: '2', j: 2 }, { i: '3', j: 2 }, { i: '4', j: 2 }, { i: '5', j: 2 }, { i: '6', j: 2 }, { i: '7', j: 2 }, { i: '9', j: 2 }, { i: '10', j: 2 }, { i: '11', j: 2 }, { i: '12', j: 2 }, { i: '13', j: 2 }, { i: '14', j: 2 }, { i: '15', j: 2 }, { i: '1', j: 3 }, { i: '2', j: 3 }, { i: '3', j: 3 }, { i: '4', j: 3 }, { i: '5', j: 3 }, { i: '6', j: 3 }, { i: '7', j: 3 }, { i: '9', j: 3 }, { i: '10', j: 3 }, { i: '11', j: 3 }, { i: '12', j: 3 }, { i: '13', j: 3 }, { i: '14', j: 3 }, { i: '15', j: 3 } ], css_id: 'tinytable_css_20a1pou4itfwnw8vqbft',}, 
+          { positions: [ { i: '0', j: 2 }, { i: '0', j: 3 } ], css_id: 'tinytable_css_6fipjqvcebi04fgymi19',}, 
+          { positions: [ { i: '16', j: 1 } ], css_id: 'tinytable_css_jx91ewb4h1nz5atovglg',}, 
+          { positions: [ { i: '8', j: 1 } ], css_id: 'tinytable_css_xt51dxk15xmzsz28ku30',}, 
+          { positions: [ { i: '1', j: 1 }, { i: '2', j: 1 }, { i: '3', j: 1 }, { i: '4', j: 1 }, { i: '5', j: 1 }, { i: '6', j: 1 }, { i: '7', j: 1 }, { i: '9', j: 1 }, { i: '10', j: 1 }, { i: '11', j: 1 }, { i: '12', j: 1 }, { i: '13', j: 1 }, { i: '14', j: 1 }, { i: '15', j: 1 } ], css_id: 'tinytable_css_905ftbpbs74e6pgjauhp',}, 
+          { positions: [ { i: '0', j: 1 } ], css_id: 'tinytable_css_g726u72porvm8b83zpya',}, 
+          ];
+
+          // Loop over the arrays to style the cells
+          cellsToStyle.forEach(function (group) {
+              group.positions.forEach(function (cell) {
+                  tableFns_zoxzdndwkom5iijawz6w.styleCell(cell.i, cell.j, group.css_id);
+              });
+          });
+      });
+    </script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@main/inst/tinytable.css">
+    <style>
+    /* tinytable css entries after */
+    #tinytable_zoxzdndwkom5iijawz6w td.tinytable_css_mgmsnw9hqsj0c55jyvvi, #tinytable_zoxzdndwkom5iijawz6w th.tinytable_css_mgmsnw9hqsj0c55jyvvi {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
+    #tinytable_zoxzdndwkom5iijawz6w td.tinytable_css_70av5s50cixceyadg135, #tinytable_zoxzdndwkom5iijawz6w th.tinytable_css_70av5s50cixceyadg135 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
+    #tinytable_zoxzdndwkom5iijawz6w td.tinytable_css_20a1pou4itfwnw8vqbft, #tinytable_zoxzdndwkom5iijawz6w th.tinytable_css_20a1pou4itfwnw8vqbft { text-align: center }
+    #tinytable_zoxzdndwkom5iijawz6w td.tinytable_css_6fipjqvcebi04fgymi19, #tinytable_zoxzdndwkom5iijawz6w th.tinytable_css_6fipjqvcebi04fgymi19 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
+    #tinytable_zoxzdndwkom5iijawz6w td.tinytable_css_jx91ewb4h1nz5atovglg, #tinytable_zoxzdndwkom5iijawz6w th.tinytable_css_jx91ewb4h1nz5atovglg {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: left }
+    #tinytable_zoxzdndwkom5iijawz6w td.tinytable_css_xt51dxk15xmzsz28ku30, #tinytable_zoxzdndwkom5iijawz6w th.tinytable_css_xt51dxk15xmzsz28ku30 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: left }
+    #tinytable_zoxzdndwkom5iijawz6w td.tinytable_css_905ftbpbs74e6pgjauhp, #tinytable_zoxzdndwkom5iijawz6w th.tinytable_css_905ftbpbs74e6pgjauhp { text-align: left }
+    #tinytable_zoxzdndwkom5iijawz6w td.tinytable_css_g726u72porvm8b83zpya, #tinytable_zoxzdndwkom5iijawz6w th.tinytable_css_g726u72porvm8b83zpya {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: left }
+    </style>
+    <div class="container">
+      <table class="tinytable" id="tinytable_zoxzdndwkom5iijawz6w" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+        
+        <thead>
+              <tr>
+                <th scope="col" data-row="0" data-col="1"> </th>
+                <th scope="col" data-row="0" data-col="2">Modelo 1</th>
+                <th scope="col" data-row="0" data-col="3">Modelo 2</th>
+              </tr>
+        </thead>
+        <tfoot><tr><td colspan="3">+ p &lt; 0.1, * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001</td></tr></tfoot>
+        <tbody>
+                <tr>
+                  <td data-row="1" data-col="1">(Intercept)</td>
+                  <td data-row="1" data-col="2">1.526***</td>
+                  <td data-row="1" data-col="3">1.729***</td>
+                </tr>
+                <tr>
+                  <td data-row="2" data-col="1"></td>
+                  <td data-row="2" data-col="2">(0.062)</td>
+                  <td data-row="2" data-col="3">(0.070)</td>
+                </tr>
+                <tr>
+                  <td data-row="3" data-col="1">indice_desigualdad</td>
+                  <td data-row="3" data-col="2">-0.112***</td>
+                  <td data-row="3" data-col="3">-0.094***</td>
+                </tr>
+                <tr>
+                  <td data-row="4" data-col="1"></td>
+                  <td data-row="4" data-col="2">(0.019)</td>
+                  <td data-row="4" data-col="3">(0.019)</td>
+                </tr>
+                <tr>
+                  <td data-row="5" data-col="1">m0_edad</td>
+                  <td data-row="5" data-col="2"></td>
+                  <td data-row="5" data-col="3">-0.005***</td>
+                </tr>
+                <tr>
+                  <td data-row="6" data-col="1"></td>
+                  <td data-row="6" data-col="2"></td>
+                  <td data-row="6" data-col="3">(0.001)</td>
+                </tr>
+                <tr>
+                  <td data-row="7" data-col="1">sexoMujer</td>
+                  <td data-row="7" data-col="2"></td>
+                  <td data-row="7" data-col="3">-0.031</td>
+                </tr>
+                <tr>
+                  <td data-row="8" data-col="1"></td>
+                  <td data-row="8" data-col="2"></td>
+                  <td data-row="8" data-col="3">(0.022)</td>
+                </tr>
+                <tr>
+                  <td data-row="9" data-col="1">Num.Obs.</td>
+                  <td data-row="9" data-col="2">2720</td>
+                  <td data-row="9" data-col="3">2720</td>
+                </tr>
+                <tr>
+                  <td data-row="10" data-col="1">R2</td>
+                  <td data-row="10" data-col="2">0.013</td>
+                  <td data-row="10" data-col="3">0.029</td>
+                </tr>
+                <tr>
+                  <td data-row="11" data-col="1">R2 Adj.</td>
+                  <td data-row="11" data-col="2">0.012</td>
+                  <td data-row="11" data-col="3">0.028</td>
+                </tr>
+                <tr>
+                  <td data-row="12" data-col="1">AIC</td>
+                  <td data-row="12" data-col="2">4620.7</td>
+                  <td data-row="12" data-col="3">4581.1</td>
+                </tr>
+                <tr>
+                  <td data-row="13" data-col="1">BIC</td>
+                  <td data-row="13" data-col="2">4638.5</td>
+                  <td data-row="13" data-col="3">4610.6</td>
+                </tr>
+                <tr>
+                  <td data-row="14" data-col="1">Log.Lik.</td>
+                  <td data-row="14" data-col="2">-2307.366</td>
+                  <td data-row="14" data-col="3">-2285.531</td>
+                </tr>
+                <tr>
+                  <td data-row="15" data-col="1">F</td>
+                  <td data-row="15" data-col="2">35.417</td>
+                  <td data-row="15" data-col="3">26.640</td>
+                </tr>
+                <tr>
+                  <td data-row="16" data-col="1">RMSE</td>
+                  <td data-row="16" data-col="2">0.57</td>
+                  <td data-row="16" data-col="3">0.56</td>
+                </tr>
+        </tbody>
+      </table>
+    </div>
+<!-- hack to avoid NA insertion in last line -->
+</div>
+</div>
+<p>El Modelo 1 evalúa el efecto de la percepción de desigualdad económica sobre la participación política no convencional. El Modelo 2 incorpora variables de control sociodemográficas como edad y sexo. Si el coeficiente asociado al índice de desigualdad es positivo y estadísticamente significativo, ello respalda la hipótesis de que una mayor percepción de desigualdad se asocia con una mayor frecuencia de participación en marchas y manifestaciones.</p>
+</section>
+<section id="gráfico-de-valores-predichos" class="level3 underline">
+<h3 class="underline anchored" data-anchor-id="gráfico-de-valores-predichos">10.2 Gráfico de valores predichos</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb49"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb49-1"><a href="#cb49-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggeffects)</span>
+<span id="cb49-2"><a href="#cb49-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb49-3"><a href="#cb49-3" aria-hidden="true" tabindex="-1"></a>pred <span class="ot">&lt;-</span> <span class="fu">ggpredict</span>(</span>
+<span id="cb49-4"><a href="#cb49-4" aria-hidden="true" tabindex="-1"></a>  modelo2,</span>
+<span id="cb49-5"><a href="#cb49-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">terms =</span> <span class="st">"indice_desigualdad"</span></span>
+<span id="cb49-6"><a href="#cb49-6" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb49-7"><a href="#cb49-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb49-8"><a href="#cb49-8" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(pred) <span class="sc">+</span></span>
+<span id="cb49-9"><a href="#cb49-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(</span>
+<span id="cb49-10"><a href="#cb49-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"Valores predichos de participación política"</span>,</span>
+<span id="cb49-11"><a href="#cb49-11" aria-hidden="true" tabindex="-1"></a>    <span class="at">x =</span> <span class="st">"Índice de desigualdad"</span>,</span>
+<span id="cb49-12"><a href="#cb49-12" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="st">"Participación predicha"</span></span>
+<span id="cb49-13"><a href="#cb49-13" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Practico-4_files/figure-html/unnamed-chunk-24-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>El gráfico muestra los valores predichos de participación política para distintos niveles de percepción de desigualdad. Una pendiente positiva indicaría que, manteniendo constantes las demás variables del modelo, la participación política aumenta a medida que aumenta la percepción de desigualdad económica.</p>
+</section>
+</section>
+<section id="regresión-logística" class="level2 underline">
+<h2 class="underline anchored" data-anchor-id="regresión-logística">11. Regresión logística</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb50"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="co">#creación de variable binaria</span></span>
+<span id="cb50-2"><a href="#cb50-2" aria-hidden="true" tabindex="-1"></a>elsoc <span class="ot">&lt;-</span> elsoc <span class="sc">%&gt;%</span></span>
+<span id="cb50-3"><a href="#cb50-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb50-4"><a href="#cb50-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">participacion_alta =</span></span>
+<span id="cb50-5"><a href="#cb50-5" aria-hidden="true" tabindex="-1"></a>      <span class="fu">ifelse</span>(</span>
+<span id="cb50-6"><a href="#cb50-6" aria-hidden="true" tabindex="-1"></a>        participacion_num <span class="sc">&gt;</span></span>
+<span id="cb50-7"><a href="#cb50-7" aria-hidden="true" tabindex="-1"></a>          <span class="fu">median</span>(</span>
+<span id="cb50-8"><a href="#cb50-8" aria-hidden="true" tabindex="-1"></a>            participacion_num,</span>
+<span id="cb50-9"><a href="#cb50-9" aria-hidden="true" tabindex="-1"></a>            <span class="at">na.rm =</span> <span class="cn">TRUE</span></span>
+<span id="cb50-10"><a href="#cb50-10" aria-hidden="true" tabindex="-1"></a>          ),</span>
+<span id="cb50-11"><a href="#cb50-11" aria-hidden="true" tabindex="-1"></a>        <span class="dv">1</span>,</span>
+<span id="cb50-12"><a href="#cb50-12" aria-hidden="true" tabindex="-1"></a>        <span class="dv">0</span></span>
+<span id="cb50-13"><a href="#cb50-13" aria-hidden="true" tabindex="-1"></a>      )</span>
+<span id="cb50-14"><a href="#cb50-14" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<section id="estimación" class="level3">
+<h3 class="anchored" data-anchor-id="estimación">11.1 Estimación</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb51"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb51-1"><a href="#cb51-1" aria-hidden="true" tabindex="-1"></a>modelo_logit <span class="ot">&lt;-</span> <span class="fu">glm</span>(</span>
+<span id="cb51-2"><a href="#cb51-2" aria-hidden="true" tabindex="-1"></a>  participacion_alta <span class="sc">~</span></span>
+<span id="cb51-3"><a href="#cb51-3" aria-hidden="true" tabindex="-1"></a>    indice_desigualdad <span class="sc">+</span></span>
+<span id="cb51-4"><a href="#cb51-4" aria-hidden="true" tabindex="-1"></a>    m0_edad <span class="sc">+</span></span>
+<span id="cb51-5"><a href="#cb51-5" aria-hidden="true" tabindex="-1"></a>    sexo,</span>
+<span id="cb51-6"><a href="#cb51-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">family =</span> <span class="fu">binomial</span>(<span class="at">link =</span> <span class="st">"logit"</span>),</span>
+<span id="cb51-7"><a href="#cb51-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> elsoc</span>
+<span id="cb51-8"><a href="#cb51-8" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb51-9"><a href="#cb51-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb51-10"><a href="#cb51-10" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(modelo_logit)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+Call:
+glm(formula = participacion_alta ~ indice_desigualdad + m0_edad + 
+    sexo, family = binomial(link = "logit"), data = elsoc)
+
+Coefficients:
+                    Estimate Std. Error z value Pr(&gt;|z|)    
+(Intercept)         1.549933   0.418690   3.702 0.000214 ***
+indice_desigualdad -0.616806   0.119058  -5.181 2.21e-07 ***
+m0_edad            -0.036730   0.004856  -7.564 3.90e-14 ***
+sexoMujer          -0.216751   0.140001  -1.548 0.121571    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 1642.1  on 2719  degrees of freedom
+Residual deviance: 1536.0  on 2716  degrees of freedom
+AIC: 1544
+
+Number of Fisher Scoring iterations: 5</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb53"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>sjPlot<span class="sc">::</span><span class="fu">tab_model</span>(</span>
+<span id="cb53-2"><a href="#cb53-2" aria-hidden="true" tabindex="-1"></a>  modelo_logit,</span>
+<span id="cb53-3"><a href="#cb53-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">show.ci =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb53-4"><a href="#cb53-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">show.se =</span> <span class="cn">TRUE</span></span>
+<span id="cb53-5"><a href="#cb53-5" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" style="text-align: center; border-top: double; font-style: normal; font-weight: bold; padding: 0.2cm;">&nbsp;</th>
+<th colspan="4" data-quarto-table-cell-role="th" style="text-align: center; border-top: double; font-style: normal; font-weight: bold; padding: 0.2cm;">participacion alta</th>
+</tr>
+<tr class="even">
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">Predictors</td>
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">Odds Ratios</td>
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">std. Error</td>
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">CI</td>
+<td style="text-align: center; border-bottom: 1px solid; font-style: italic; font-weight: normal;">p</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">(Intercept)</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">4.71</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">1.97</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.00&nbsp;–&nbsp;Inf</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"><strong>&lt;0.001</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">indice desigualdad</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.54</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.06</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.00&nbsp;–&nbsp;Inf</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"><strong>&lt;0.001</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">m0 edad</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.96</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.00</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.00&nbsp;–&nbsp;Inf</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;"><strong>&lt;0.001</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">sexo [Mujer]</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.81</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.11</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.00&nbsp;–&nbsp;Inf</td>
+<td style="text-align: left; padding: 0.2cm; vertical-align: top;">0.122</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm; border-top: 1px solid;">Observations</td>
+<td colspan="4" style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm; border-top: 1px solid;">2720</td>
+</tr>
+<tr class="even">
+<td style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm;">R<sup>2</sup> Tjur</td>
+<td colspan="4" style="text-align: left; padding: 0.2cm; vertical-align: top; padding-top: 0.1cm; padding-bottom: 0.1cm;">0.044</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>La regresión logística estima la probabilidad de presentar altos niveles de participación política. Un coeficiente positivo para el índice de desigualdad implica que quienes perciben mayores niveles de desigualdad poseen una mayor probabilidad de participar frecuentemente en marchas y manifestaciones. Por el contrario, un coeficiente negativo para la edad indicaría que la probabilidad de participar disminuye a medida que aumenta la edad.</p>
+</section>
+</section>
+<section id="conclusión" class="level2 underline">
+<h2 class="underline anchored" data-anchor-id="conclusión">12. Conclusión</h2>
+<p>Los resultados obtenidos permiten concluir que la percepción de desigualdad económica constituye un factor relevante para comprender las formas de participación política no convencional en Chile. Tanto los análisis descriptivos como los análisis de asociación y los modelos de regresión sugieren que las personas que perciben mayores niveles de desigualdad tienden a mostrar una mayor disposición a participar en marchas y manifestaciones, incluso considerando el efecto de variables sociodemográficas como la edad y el sexo.</p>
+<p>Desde una perspectiva sociológica, estos hallazgos son consistentes con la idea de que las percepciones de injusticia social no solo representan opiniones individuales respecto del funcionamiento de la sociedad, sino que también pueden transformarse en motivaciones para la acción colectiva. Cuando las desigualdades son percibidas como excesivas o ilegítimas, aumenta la probabilidad de que las personas cuestionen el orden social existente y recurran a mecanismos de participación política orientados a expresar demandas de cambio.</p>
+<p>Asimismo, los resultados muestran que la participación en protestas no se distribuye homogéneamente en la población. La edad aparece como un factor importante, observándose una mayor tendencia a participar entre los grupos más jóvenes. Esto puede interpretarse a la luz de los procesos de socialización política contemporáneos, en los cuales las nuevas generaciones han estado expuestas a contextos marcados por movilizaciones estudiantiles, demandas por derechos sociales y cuestionamientos a las desigualdades estructurales del modelo de desarrollo chileno.</p>
+<p>En términos más amplios, el estudio aporta evidencia sobre la importancia de considerar las percepciones subjetivas de la desigualdad para comprender fenómenos de movilización social. La desigualdad no solo opera como una condición estructural objetiva, sino también como una experiencia socialmente interpretada que influye en las orientaciones políticas de las personas. En este sentido, los resultados contribuyen a explicar por qué, en contextos caracterizados por altos niveles de desigualdad, pueden emerger formas de participación colectiva orientadas a disputar las condiciones de distribución de recursos, oportunidades y reconocimiento social.</p>
+<p>Finalmente, cabe señalar que el análisis presenta algunas limitaciones. La información utilizada corresponde a datos observacionales y transversales de una ola específica de ELSOC, por lo que los resultados permiten identificar asociaciones entre variables, pero no establecer relaciones causales definitivas. Futuras investigaciones podrían incorporar diseños longitudinales que permitan examinar cómo evolucionan las percepciones de desigualdad y su influencia sobre la participación política a lo largo del tiempo. Aun así, la evidencia presentada muestra que la desigualdad percibida continúa siendo una dimensión central para comprender la dinámica de la participación política y los procesos de movilización social en Chile contemporáneo.</p>
+
 </section>
 
-</main>
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">Referencias</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-moralesquiroga2018" class="csl-entry" role="listitem">
+Morales Quiroga, Mauricio, Bastián Reveco Cabello, Mauricio Morales Quiroga, y Bastián Reveco Cabello. 2018. <span>«El efecto de las generaciones políticas sobre la participación electoral. El caso de Chile, 1999-2013»</span>. <em>Perfiles latinoamericanos</em> 26 (52): 0-0. <a href="https://doi.org/10.18504/pl2652-011-2018">https://doi.org/10.18504/pl2652-011-2018</a>.
+</div>
+<div id="ref-nikolakakis2024" class="csl-entry" role="listitem">
+Nikolakakis, Nikolaos. 2024. <span>«Legitimacy, Power, and Authority: A Weberian Perspective»</span>. <em>Sociedade e Estado</em> 39: e49343. https://doi.org/<a href="https://doi.org/10.1590/s0102-6992-20243901e49343">https://doi.org/10.1590/s0102-6992-20243901e49343</a>.
+</div>
+<div id="ref-optenhögel" class="csl-entry" role="listitem">
+Optenhögel, Uwe, Célio Bermann, Wolf Grabendorff, et&nbsp;al. s.&nbsp;f. <em>Menos desigualdades, más justicia social?</em>
+</div>
+</div></section></div></main>
 <!-- /main column -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

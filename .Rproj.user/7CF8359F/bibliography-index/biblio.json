@@ -1,0 +1,68 @@
+{
+    "sources": [
+        {
+            "DOI": "https://doi.org/10.1590/s0102-6992-20243901e49343",
+            "URL": "https://www.scielo.br/j/se/a/3wGCk5GFWrkdqGr5rZ6LY8n/?format=html&lang=en&utm_source=chatgpt.com",
+            "author": [
+                {
+                    "family": "Nikolakakis",
+                    "given": "Nikolaos"
+                }
+            ],
+            "container-title": "Sociedade e Estado",
+            "id": "nikolakakis2024",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "language": "en",
+            "page": "e49343",
+            "title": "Legitimacy, power, and authority: A weberian perspective",
+            "title-short": "Legitimacy, power, and authority",
+            "type": "article-journal",
+            "volume": "39"
+        },
+        {
+            "DOI": "10.18504/pl2652-011-2018",
+            "URL": "http://www.scielo.org.mx/scielo.php?script=sci_abstract&pid=S0188-76532018000200009&lng=es&nrm=iso&tlng=es",
+            "author": [
+                {
+                    "family": "Morales Quiroga",
+                    "given": "Mauricio"
+                },
+                {
+                    "family": "Reveco Cabello",
+                    "given": "Bastián"
+                },
+                {
+                    "family": "Morales Quiroga",
+                    "given": "Mauricio"
+                },
+                {
+                    "family": "Reveco Cabello",
+                    "given": "Bastián"
+                }
+            ],
+            "container-title": "Perfiles latinoamericanos",
+            "id": "moralesquiroga2018",
+            "issue": "52",
+            "issued": {
+                "date-parts": [
+                    [
+                        2018,
+                        12
+                    ]
+                ]
+            },
+            "language": "es",
+            "page": "0-0",
+            "title": "El efecto de las generaciones políticas sobre la participación electoral. El caso de Chile, 1999-2013",
+            "type": "article-journal",
+            "volume": "26"
+        }
+    ],
+    "project_biblios": []
+}
